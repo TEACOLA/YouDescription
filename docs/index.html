@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - YouDescription</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #dc2626;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111114;
+        --surface: #1c1c21;
+        --text: #f4f4f5;
+        --muted: #a1a1aa;
+        --border: #2e2e35;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 40px 20px;
+    }
+
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 16px;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    h3 {
+      font-size: 15px;
+      font-weight: 700;
+      margin-top: 18px;
+      margin-bottom: 6px;
+    }
+
+    p, ul {
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 1px 5px;
+      border-radius: 4px;
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>YouDescription — プライバシーポリシー / Privacy Policy</h1>
+      <p class="meta">最終更新日 / Last Updated: 2026-12-07</p>
+    </header>
+
+    <section lang="ja">
+      <h2>日本語（Japanese）</h2>
+      <p>
+        Chrome 拡張機能「YouDescription」（以下「本拡張機能」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めます。
+      </p>
+
+      <h3>1. 収集しない情報</h3>
+      <p>
+        本拡張機能は、ユーザーの個人情報、閲覧履歴、検索履歴、YouTube アカウント情報、視聴履歴などを一切収集・追跡・外部送信しません。
+      </p>
+
+      <h3>2. ローカルストレージの利用</h3>
+      <p>
+        本拡張機能は、以下の目的でブラウザ内のローカルストレージ（<code>chrome.storage.local</code>）のみを使用します。
+      </p>
+      <ul>
+        <li>表示設定（有効/無効、概要文の文字数、高評価率フィルター、動画の長さフィルター、切替ボタン表示）の保存</li>
+        <li>表示速度向上のための、公開動画情報（概要文・視聴回数・高評価数・動画の長さ）の一時キャッシュ</li>
+      </ul>
+      <p>これらのデータはすべてユーザーの端末内にのみ保存され、開発者や第三者のサーバーへ送信されることはありません。</p>
+
+      <h3>3. 通信について</h3>
+      <p>
+        本拡張機能は、表示中の YouTube 動画の概要文や公開メタデータを取得するため、ユーザーのブラウザから直接 <code>https://www.youtube.com</code> へアクセスします。YouTube 以外の外部サーバーとの通信は行いません。
+      </p>
+
+      <h3>4. ポリシーの変更</h3>
+      <p>
+        本ポリシーの内容は必要に応じて改定されることがあります。改定後の内容は本ページに掲載された時点で効力を生じます。
+      </p>
+    </section>
+
+    <section lang="en">
+      <h2>English</h2>
+      <p>
+        The Chrome extension "YouDescription" (the "Extension") respects your privacy and is committed to protecting it.
+      </p>
+
+      <h3>1. Information We Do Not Collect</h3>
+      <p>
+        The Extension does not collect, track, store, or transmit any personal information, browsing history, search queries, YouTube account data, or watch history.
+      </p>
+
+      <h3>2. Local Storage</h3>
+      <p>
+        The Extension uses your browser's local storage (<code>chrome.storage.local</code>) solely for:
+      </p>
+      <ul>
+        <li>Saving your preferences (toggle state, description length, like rate filter, duration filter, floating button visibility)</li>
+        <li>Temporarily caching public video metadata (description, view count, like count, duration) to improve performance</li>
+      </ul>
+      <p>All data remains strictly on your device and is never transmitted to developer servers or third parties.</p>
+
+      <h3>3. Network Requests</h3>
+      <p>
+        To display video descriptions and public metadata, the Extension makes requests directly from your browser to <code>https://www.youtube.com</code>. It does not communicate with any other external servers.
+      </p>
+
+      <h3>4. Changes to This Policy</h3>
+      <p>
+        This Privacy Policy may be updated as necessary. Any changes will take effect when posted on this page.
+      </p>
+    </section>
+  </main>
+</body>
+</html>

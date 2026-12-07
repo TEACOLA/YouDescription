@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "YouDescription"
+  },
+  "extDescription": {
+    "message": "扇動的だったり、思わせぶりなサムネイル画像を非表示にして、YouTubeをRSSリーダーのような外見にするChrome拡張です"
+  },
+  "actionTitle": {
+    "message": "YouDescription 設定"
+  },
+  "popupSubtitle": {
+    "message": "サムネイルに惑わされず、タイトルと概要文で動画を選ぶ"
+  },
+  "toggleAriaLabel": {
+    "message": "YouDescription 切り替え"
+  },
+  "snippetLengthLabel": {
+    "message": "概要文の文字数"
+  },
+  "chars0": {
+    "message": "0 文字"
+  },
+  "chars70": {
+    "message": "約 70 文字"
+  },
+  "chars140": {
+    "message": "約 140 文字"
+  },
+  "chars280": {
+    "message": "約 280 文字"
+  },
+  "minLikeRateLabel": {
+    "message": "高評価率フィルター"
+  },
+  "rate0": {
+    "message": "0% 以上（すべての動画を表示）"
+  },
+  "rate1": {
+    "message": "1% 以上"
+  },
+  "rate2": {
+    "message": "2% 以上"
+  },
+  "rate4": {
+    "message": "4% 以上"
+  },
+  "maxDurationLabel": {
+    "message": "動画の長さフィルター"
+  },
+  "duration0": {
+    "message": "上限なし（すべての動画を表示）"
+  },
+  "duration60": {
+    "message": "60分未満"
+  },
+  "duration10": {
+    "message": "10分未満"
+  },
+  "duration3": {
+    "message": "3分未満"
+  },
+  "durationTitanic": {
+    "message": "タイタニック(194分以上)"
+  },
+  "showFloatingToggleLabel": {
+    "message": "画面右下に切替ボタンを表示"
+  },
+  "shortcutsTitle": {
+    "message": "キーボードショートカット"
+  },
+  "shortcutNavDesc": {
+    "message": "次の動画 / 前の動画へ移動"
+  },
+  "shortcutToggleDesc": {
+    "message": "概要欄を開閉"
+  },
+  "shortcutOpenDesc": {
+    "message": "フォーカス中の動画を観る"
+  },
+  "cacheStats": {
+    "message": "キャッシュ: $COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "clearCacheBtn": {
+    "message": "キャッシュ削除"
+  },
+  "clearCacheDone": {
+    "message": "削除しました"
+  },
+  "floatingOnLabel": {
+    "message": "YouDescription（クリックで通常表示）"
+  },
+  "floatingOffLabel": {
+    "message": "YouTube（クリックで概要文表示）"
+  },
+  "loadingDesc": {
+    "message": "概要文を読み込み中…"
+  },
+  "emptyDesc": {
+    "message": "概要欄のテキストはありません"
+  },
+  "errorDesc": {
+    "message": "概要文を取得できませんでした"
+  },
+  "moreBtn": {
+    "message": "もっと見る"
+  },
+  "closeBtn": {
+    "message": "閉じる"
+  },
+  "watchBtn": {
+    "message": "動画を観る"
+  },
+  "satisfactionMetric": {
+    "message": "高評価率: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "satisfactionTooltip": {
+    "message": "高評価数 ÷ 視聴回数（$LIKES$ ÷ $VIEWS$）",
+    "placeholders": {
+      "likes": {
+        "content": "$1"
+      },
+      "views": {
+        "content": "$2"
+      }
+    }
+  },
+  "durationMetric": {
+    "message": "動画の長さ($VALUE$)",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  }
+}

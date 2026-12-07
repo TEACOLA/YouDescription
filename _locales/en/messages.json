@@ -1,0 +1,145 @@
+{
+  "extName": {
+    "message": "YouDescription"
+  },
+  "extDescription": {
+    "message": "Hide sensational or clickbait thumbnails and turn YouTube into an RSS reader-like text view."
+  },
+  "actionTitle": {
+    "message": "YouDescription Settings"
+  },
+  "popupSubtitle": {
+    "message": "Choose videos by title and description, free from clickbait thumbnails"
+  },
+  "toggleAriaLabel": {
+    "message": "Toggle YouDescription"
+  },
+  "snippetLengthLabel": {
+    "message": "Description length"
+  },
+  "chars0": {
+    "message": "0 chars"
+  },
+  "chars70": {
+    "message": "~70 chars"
+  },
+  "chars140": {
+    "message": "~140 chars"
+  },
+  "chars280": {
+    "message": "~280 chars"
+  },
+  "minLikeRateLabel": {
+    "message": "Minimum like rate"
+  },
+  "rate0": {
+    "message": "0% or more (Show all videos)"
+  },
+  "rate1": {
+    "message": "1% or more"
+  },
+  "rate2": {
+    "message": "2% or more"
+  },
+  "rate4": {
+    "message": "4% or more"
+  },
+  "maxDurationLabel": {
+    "message": "Maximum duration"
+  },
+  "duration0": {
+    "message": "No limit (Show all videos)"
+  },
+  "duration60": {
+    "message": "Under 60 min"
+  },
+  "duration10": {
+    "message": "Under 10 min"
+  },
+  "duration3": {
+    "message": "Under 3 min"
+  },
+  "durationTitanic": {
+    "message": "Titanic (194 min or more)"
+  },
+  "showFloatingToggleLabel": {
+    "message": "Show toggle button at bottom-right"
+  },
+  "shortcutsTitle": {
+    "message": "Keyboard shortcuts"
+  },
+  "shortcutNavDesc": {
+    "message": "Move to next / previous video"
+  },
+  "shortcutToggleDesc": {
+    "message": "Expand / collapse description"
+  },
+  "shortcutOpenDesc": {
+    "message": "Watch focused video"
+  },
+  "cacheStats": {
+    "message": "Cache: $COUNT$ items",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "clearCacheBtn": {
+    "message": "Clear cache"
+  },
+  "clearCacheDone": {
+    "message": "Cleared"
+  },
+  "floatingOnLabel": {
+    "message": "YouDescription (click for normal view)"
+  },
+  "floatingOffLabel": {
+    "message": "YouTube (click for text view)"
+  },
+  "loadingDesc": {
+    "message": "Loading description…"
+  },
+  "emptyDesc": {
+    "message": "No description available"
+  },
+  "errorDesc": {
+    "message": "Could not load description"
+  },
+  "moreBtn": {
+    "message": "Show more"
+  },
+  "closeBtn": {
+    "message": "Close"
+  },
+  "watchBtn": {
+    "message": "Watch video"
+  },
+  "satisfactionMetric": {
+    "message": "Like rate: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "satisfactionTooltip": {
+    "message": "Likes ÷ Views ($LIKES$ ÷ $VIEWS$)",
+    "placeholders": {
+      "likes": {
+        "content": "$1"
+      },
+      "views": {
+        "content": "$2"
+      }
+    }
+  },
+  "durationMetric": {
+    "message": "Duration: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouDescription</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header class="header">
+      <div class="brand">
+        <img class="brand-icon" src="../icons/icon-48.png" alt="">
+        <h1>YouDescription</h1>
+      </div>
+      <label class="switch" data-i18n-aria="toggleAriaLabel" aria-label="Toggle YouDescription">
+        <input type="checkbox" id="rssMode">
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <p class="subtitle" data-i18n="popupSubtitle">サムネイルに惑わされず、タイトルと概要文で動画を選ぶ</p>
+
+    <section class="card">
+      <div class="field">
+        <label for="snippetLength" data-i18n="snippetLengthLabel">概要文の文字数</label>
+        <select id="snippetLength">
+          <option value="0" data-i18n="chars0">0 文字</option>
+          <option value="70" data-i18n="chars70">約 70 文字</option>
+          <option value="140" data-i18n="chars140">約 140 文字</option>
+          <option value="280" data-i18n="chars280">約 280 文字</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="minLikeRate" data-i18n="minLikeRateLabel">高評価率フィルター</label>
+        <select id="minLikeRate">
+          <option value="0" data-i18n="rate0">0% 以上（すべての動画を表示）</option>
+          <option value="1" data-i18n="rate1">1% 以上</option>
+          <option value="2" data-i18n="rate2">2% 以上</option>
+          <option value="4" data-i18n="rate4">4% 以上</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="maxDurationMinutes" data-i18n="maxDurationLabel">動画の長さフィルター</label>
+        <select id="maxDurationMinutes">
+          <option value="0" data-i18n="duration0">上限なし（すべての動画を表示）</option>
+          <option value="60" data-i18n="duration60">60分未満</option>
+          <option value="10" data-i18n="duration10">10分未満</option>
+          <option value="3" data-i18n="duration3">3分未満</option>
+          <option value="titanic" data-i18n="durationTitanic">タイタニック(194分以上)</option>
+        </select>
+      </div>
+
+      <div class="field row">
+        <label for="showFloatingToggle" data-i18n="showFloatingToggleLabel">画面右下に切替ボタンを表示</label>
+        <input type="checkbox" id="showFloatingToggle">
+      </div>
+    </section>
+
+    <section class="card shortcuts">
+      <h2 class="section-title" data-i18n="shortcutsTitle">キーボードショートカット</h2>
+      <ul class="shortcut-list">
+        <li>
+          <span class="keys"><kbd>j</kbd> / <kbd>k</kbd></span>
+          <span data-i18n="shortcutNavDesc">次の動画 / 前の動画へ移動</span>
+        </li>
+        <li>
+          <span class="keys"><kbd>o</kbd></span>
+          <span data-i18n="shortcutToggleDesc">概要欄を開閉</span>
+        </li>
+        <li>
+          <span class="keys"><kbd>Enter</kbd></span>
+          <span data-i18n="shortcutOpenDesc">フォーカス中の動画を観る</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <span id="cacheStats" class="cache-stats"></span>
+      <button id="clearCache" type="button" class="btn-secondary" data-i18n="clearCacheBtn">キャッシュ削除</button>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
