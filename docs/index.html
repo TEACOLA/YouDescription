@@ -69,6 +69,10 @@
       margin-bottom: 24px;
     }
 
+    section[hidden] {
+      display: none;
+    }
+
     h2 {
       font-size: 18px;
       font-weight: 700;
@@ -106,17 +110,57 @@
       border-radius: 4px;
       color: var(--text);
     }
+
+    footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 6px;
+      padding: 4px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
   </style>
 </head>
 <body>
   <main>
     <header>
-      <h1>YouDescription — プライバシーポリシー / Privacy Policy</h1>
-      <p class="meta">最終更新日 / Last Updated: 2026-12-07</p>
+      <h1 id="pageTitle">YouDescription — プライバシーポリシー</h1>
+      <p id="pageMeta" class="meta">最終更新日: 2026-12-07</p>
     </header>
 
-    <section lang="ja">
-      <h2>日本語（Japanese）</h2>
+    <section id="sec-ja" lang="ja">
+      <h2>プライバシーポリシー</h2>
       <p>
         Chrome 拡張機能「YouDescription」（以下「本拡張機能」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めます。
       </p>
@@ -147,8 +191,8 @@
       </p>
     </section>
 
-    <section lang="en">
-      <h2>English</h2>
+    <section id="sec-en" lang="en" hidden>
+      <h2>Privacy Policy</h2>
       <p>
         The Chrome extension "YouDescription" (the "Extension") respects your privacy and is committed to protecting it.
       </p>
@@ -178,6 +222,65 @@
         This Privacy Policy may be updated as necessary. Any changes will take effect when posted on this page.
       </p>
     </section>
+
+    <footer>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="ja" aria-pressed="true">日本語</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">English</button>
+      </div>
+    </footer>
   </main>
+
+  <script>
+    const titleEl = document.getElementById('pageTitle');
+    const metaEl = document.getElementById('pageMeta');
+    const secJa = document.getElementById('sec-ja');
+    const secEn = document.getElementById('sec-en');
+    const buttons = document.querySelectorAll('.lang-btn');
+
+    function setLanguage(lang) {
+      const isJa = lang === 'ja';
+      document.documentElement.lang = isJa ? 'ja' : 'en';
+      document.title = isJa
+        ? 'プライバシーポリシー - YouDescription'
+        : 'Privacy Policy - YouDescription';
+      titleEl.textContent = isJa
+        ? 'YouDescription — プライバシーポリシー'
+        : 'YouDescription — Privacy Policy';
+      metaEl.textContent = isJa
+        ? '最終更新日: 2026-12-07'
+        : 'Last Updated: 2026-12-07';
+
+      secJa.hidden = !isJa;
+      secEn.hidden = isJa;
+
+      buttons.forEach((btn) => {
+        btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang));
+      });
+
+      try {
+        localStorage.setItem('youdesc_policy_lang', lang);
+      } catch {}
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+    });
+
+    const params = new URLSearchParams(location.search);
+    const urlLang = params.get('lang');
+    let savedLang = null;
+    try {
+      savedLang = localStorage.getItem('youdesc_policy_lang');
+    } catch {}
+    const browserLang = (navigator.language || '').toLowerCase().startsWith('ja') ? 'ja' : 'en';
+    const initialLang = (urlLang === 'ja' || urlLang === 'en')
+      ? urlLang
+      : (savedLang === 'ja' || savedLang === 'en')
+        ? savedLang
+        : browserLang;
+
+    setLanguage(initialLang);
+  </script>
 </body>
 </html>
